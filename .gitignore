@@ -1,1 +1,37 @@
+# ---------------------------------------------------------------
+# Datos del censo y archivos generados (se regeneran con el código)
+# ---------------------------------------------------------------
+salidas/
 *.csv
+*.csv.gz
+*.parquet
+*.npy
+*.npz
+*.pkl
+!datos/cantones_dpa.csv
+
+# Archivos de resultados que no forman parte del repositorio
+*.docx
+*.xlsx
+!datos/DICCIONARIO_BDD_CANTON.xlsx
+*.pdf
+*.png
+*.jpg
+modelos/**/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

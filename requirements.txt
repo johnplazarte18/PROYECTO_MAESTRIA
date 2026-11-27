@@ -1,0 +1,15 @@
+# Librerías de Python del proyecto (Python 3.10 o superior)
+# Instalación:  python -m pip install -r requirements.txt
+#
+# scikit-learn se fija en 1.7.2 porque los modelos guardados (.joblib) se
+# entrenaron con esa versión; otra versión puede no abrirlos correctamente.
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+lightgbm==4.6.0
+joblib==1.5.2
+matplotlib==3.10.7
+openpyxl==3.1.5
+python-docx==1.2.0
+streamlit==1.65.0

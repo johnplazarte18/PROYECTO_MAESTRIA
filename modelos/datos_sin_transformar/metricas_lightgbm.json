@@ -1,0 +1,41 @@
+{
+ "modelo": "LightGBM (sin transformar)",
+ "variables": [
+  "I01",
+  "CANTON",
+  "AUR",
+  "P01",
+  "P02",
+  "P03",
+  "P11",
+  "P31",
+  "P10R",
+  "POB_IG_OS",
+  "DFUNC",
+  "ANALF_DIG",
+  "NBI_HOGAR",
+  "MIGRA_PROV_5A",
+  "MIGRA_CANTON_5A"
+ ],
+ "umbral": 0.5,
+ "metricas": {
+  "AUC": 0.7996510059093844,
+  "PR-AUC": 0.7113273958228342,
+  "Accuracy": 0.7136564297818537,
+  "Accuracy balanceada": 0.7217504075756143,
+  "Precisión": 0.6037186280732311,
+  "Sensibilidad": 0.7576004544219703,
+  "Especificidad": 0.6859003607292581,
+  "F1": 0.671962235529598,
+  "Log-loss": 0.5410462387722859,
+  "Brier": 0.18361436215757676,
+  "VP": 122704.0,
+  "FN": 39260.0,
+  "VN": 175882.0,
+  "FP": 80543.0,
+  "Tiempo de entrenamiento (s)": 19.685911655426025,
+  "Tiempo de predicción (s)": 3.2647204399108887,
+  "Filas de entrenamiento": 1676219.0,
+  "Variables": 15.0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "modelo": "Regresión logística (sin transformar)",
+ "variables": [
+  "I01",
+  "CANTON",
+  "AUR",
+  "P01",
+  "P02",
+  "P03",
+  "P11",
+  "P31",
+  "P10R",
+  "POB_IG_OS",
+  "DFUNC",
+  "ANALF_DIG",
+  "NBI_HOGAR",
+  "MIGRA_PROV_5A",
+  "MIGRA_CANTON_5A"
+ ],
+ "umbral": 0.5,
+ "metricas": {
+  "AUC": 0.7511083152171962,
+  "PR-AUC": 0.6357349432505884,
+  "Accuracy": 0.6652732265905652,
+  "Accuracy balanceada": 0.6836321164867094,
+  "Precisión": 0.5485190596360738,
+  "Sensibilidad": 0.7649477661702601,
+  "Especificidad": 0.6023164668031589,
+  "F1": 0.6389022107396464,
+  "Log-loss": 0.5894476147046684,
+  "Brier": 0.20394830343028741,
+  "VP": 123894.0,
+  "FN": 38070.0,
+  "VN": 154449.0,
+  "FP": 101976.0,
+  "Tiempo de entrenamiento (s)": 147.98083353042603,
+  "Tiempo de predicción (s)": 0.0411534309387207,
+  "Filas de entrenamiento": 1676219.0,
+  "Variables": 15.0
+ }
+}

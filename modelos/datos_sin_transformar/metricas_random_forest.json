@@ -1,0 +1,41 @@
+{
+ "modelo": "Random Forest (sin transformar)",
+ "variables": [
+  "I01",
+  "CANTON",
+  "AUR",
+  "P01",
+  "P02",
+  "P03",
+  "P11",
+  "P31",
+  "P10R",
+  "POB_IG_OS",
+  "DFUNC",
+  "ANALF_DIG",
+  "NBI_HOGAR",
+  "MIGRA_PROV_5A",
+  "MIGRA_CANTON_5A"
+ ],
+ "umbral": 0.5,
+ "metricas": {
+  "AUC": 0.7937462610264214,
+  "PR-AUC": 0.7031148371902997,
+  "Accuracy": 0.7086897600080309,
+  "Accuracy balanceada": 0.7169900538092921,
+  "Precisión": 0.5982046168395573,
+  "Sensibilidad": 0.7537539206243363,
+  "Especificidad": 0.6802261869942479,
+  "F1": 0.6670309225965255,
+  "Log-loss": 0.5480939596174205,
+  "Brier": 0.1861078062088143,
+  "VP": 122081.0,
+  "FN": 39883.0,
+  "VN": 174427.0,
+  "FP": 81998.0,
+  "Tiempo de entrenamiento (s)": 23.979370832443237,
+  "Tiempo de predicción (s)": 3.1359012126922607,
+  "Filas de entrenamiento": 500000.0,
+  "Variables": 15.0
+ }
+}

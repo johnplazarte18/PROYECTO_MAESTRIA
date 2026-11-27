@@ -1,0 +1,222 @@
+codigo_canton,canton,codigo_provincia,provincia
+0101,Cuenca,01,Azuay
+0102,Girón,01,Azuay
+0103,Gualaceo,01,Azuay
+0104,Nabón,01,Azuay
+0105,Paute,01,Azuay
+0106,Pucará,01,Azuay
+0107,San Fernando,01,Azuay
+0108,Santa Isabel,01,Azuay
+0109,Sígsig,01,Azuay
+0110,Oña,01,Azuay
+0111,Chordeleg,01,Azuay
+0112,El Pan,01,Azuay
+0113,Sevilla de Oro,01,Azuay
+0114,Guachapala,01,Azuay
+0115,Camilo Ponce Enríquez,01,Azuay
+0201,Guaranda,02,Bolívar
+0202,Chillanes,02,Bolívar
+0203,Chimbo,02,Bolívar
+0204,Echeandía,02,Bolívar
+0205,San Miguel,02,Bolívar
+0206,Caluma,02,Bolívar
+0207,Las Naves,02,Bolívar
+0301,Azogues,03,Cañar
+0302,Biblián,03,Cañar
+0303,Cañar,03,Cañar
+0304,La Troncal,03,Cañar
+0305,El Tambo,03,Cañar
+0306,Déleg,03,Cañar
+0307,Suscal,03,Cañar
+0401,Tulcán,04,Carchi
+0402,Bolívar,04,Carchi
+0403,Espejo,04,Carchi
+0404,Mira,04,Carchi
+0405,Montúfar,04,Carchi
+0406,San Pedro de Huaca,04,Carchi
+0501,Latacunga,05,Cotopaxi
+0502,La Maná,05,Cotopaxi
+0503,Pangua,05,Cotopaxi
+0504,Pujilí,05,Cotopaxi
+0505,Salcedo,05,Cotopaxi
+0506,Saquisilí,05,Cotopaxi
+0507,Sigchos,05,Cotopaxi
+0601,Riobamba,06,Chimborazo
+0602,Alausí,06,Chimborazo
+0603,Colta,06,Chimborazo
+0604,Chambo,06,Chimborazo
+0605,Chunchi,06,Chimborazo
+0606,Guamote,06,Chimborazo
+0607,Guano,06,Chimborazo
+0608,Pallatanga,06,Chimborazo
+0609,Penipe,06,Chimborazo
+0610,Cumandá,06,Chimborazo
+0701,Machala,07,El Oro
+0702,Arenillas,07,El Oro
+0703,Atahualpa,07,El Oro
+0704,Balsas,07,El Oro
+0705,Chilla,07,El Oro
+0706,El Guabo,07,El Oro
+0707,Huaquillas,07,El Oro
+0708,Marcabelí,07,El Oro
+0709,Pasaje,07,El Oro
+0710,Piñas,07,El Oro
+0711,Portovelo,07,El Oro
+0712,Santa Rosa,07,El Oro
+0713,Zaruma,07,El Oro
+0714,Las Lajas,07,El Oro
+0801,Esmeraldas,08,Esmeraldas
+0802,Eloy Alfaro,08,Esmeraldas
+0803,Muisne,08,Esmeraldas
+0804,Quinindé,08,Esmeraldas
+0805,San Lorenzo,08,Esmeraldas
+0806,Atacames,08,Esmeraldas
+0807,Rioverde,08,Esmeraldas
+0901,Guayaquil,09,Guayas
+0902,Alfredo Baquerizo Moreno (juján),09,Guayas
+0903,Balao,09,Guayas
+0904,Balzar,09,Guayas
+0905,Colimes,09,Guayas
+0906,Daule,09,Guayas
+0907,Durán,09,Guayas
+0908,El Empalme,09,Guayas
+0909,El Triunfo,09,Guayas
+0910,Milagro,09,Guayas
+0911,Naranjal,09,Guayas
+0912,Naranjito,09,Guayas
+0913,Palestina,09,Guayas
+0914,Pedro Carbo,09,Guayas
+0916,Samborondón,09,Guayas
+0918,Santa Lucía,09,Guayas
+0919,Salitre,09,Guayas
+0920,San Jacinto de Yaguachi,09,Guayas
+0921,Playas,09,Guayas
+0922,Simón Bolívar,09,Guayas
+0923,Coronel Marcelino Maridueña,09,Guayas
+0924,Lomas de Sargentillo,09,Guayas
+0925,Nobol,09,Guayas
+0927,General Antonio Elizalde,09,Guayas
+0928,Isidro Ayora,09,Guayas
+1001,Ibarra,10,Imbabura
+1002,Antonio Ante,10,Imbabura
+1003,Cotacachi,10,Imbabura
+1004,Otavalo,10,Imbabura
+1005,Pimampiro,10,Imbabura
+1006,San Miguel de Urcuquí,10,Imbabura
+1101,Loja,11,Loja
+1102,Calvas,11,Loja
+1103,Catamayo,11,Loja
+1104,Celica,11,Loja
+1105,Chaguarpamba,11,Loja
+1106,Espíndola,11,Loja
+1107,Gonzanamá,11,Loja
+1108,Macará,11,Loja
+1109,Paltas,11,Loja
+1110,Puyango,11,Loja
+1111,Saraguro,11,Loja
+1112,Sozoranga,11,Loja
+1113,Zapotillo,11,Loja
+1114,Pindal,11,Loja
+1115,Quilanga,11,Loja
+1116,Olmedo,11,Loja
+1201,Babahoyo,12,Los Ríos
+1202,Baba,12,Los Ríos
+1203,Montalvo,12,Los Ríos
+1204,Puebloviejo,12,Los Ríos
+1205,Quevedo,12,Los Ríos
+1206,Urdaneta,12,Los Ríos
+1207,Ventanas,12,Los Ríos
+1208,Vinces,12,Los Ríos
+1209,Palenque,12,Los Ríos
+1210,Buena Fe,12,Los Ríos
+1211,Valencia,12,Los Ríos
+1212,Mocache,12,Los Ríos
+1213,Quinsaloma,12,Los Ríos
+1301,Portoviejo,13,Manabí
+1302,Bolívar,13,Manabí
+1303,Chone,13,Manabí
+1304,El Carmen,13,Manabí
+1305,Flavio Alfaro,13,Manabí
+1306,Jipijapa,13,Manabí
+1307,Junín,13,Manabí
+1308,Manta,13,Manabí
+1309,Montecristi,13,Manabí
+1310,Paján,13,Manabí
+1311,Pichincha,13,Manabí
+1312,Rocafuerte,13,Manabí
+1313,Santa Ana,13,Manabí
+1314,Sucre,13,Manabí
+1315,Tosagua,13,Manabí
+1316,24 de Mayo,13,Manabí
+1317,Pedernales,13,Manabí
+1318,Olmedo,13,Manabí
+1319,Puerto López,13,Manabí
+1320,Jama,13,Manabí
+1321,Jaramijó,13,Manabí
+1322,San Vicente,13,Manabí
+1401,Morona,14,Morona Santiago
+1402,Gualaquiza,14,Morona Santiago
+1403,Limón Indanza,14,Morona Santiago
+1404,Palora,14,Morona Santiago
+1405,Santiago,14,Morona Santiago
+1406,Sucúa,14,Morona Santiago
+1407,Huamboya,14,Morona Santiago
+1408,San Juan Bosco,14,Morona Santiago
+1409,Taisha,14,Morona Santiago
+1410,Logroño,14,Morona Santiago
+1411,Pablo Sexto,14,Morona Santiago
+1412,Tiwintza,14,Morona Santiago
+1501,Tena,15,Napo
+1503,Archidona,15,Napo
+1504,El Chaco,15,Napo
+1507,Quijos,15,Napo
+1509,Carlos Julio Arosemena Tola,15,Napo
+1601,Pastaza,16,Pastaza
+1602,Mera,16,Pastaza
+1603,Santa Clara,16,Pastaza
+1604,Arajuno,16,Pastaza
+1701,Distrito Metropolitano de Quito,17,Pichincha
+1702,Cayambe,17,Pichincha
+1703,Mejía,17,Pichincha
+1704,Pedro Moncayo,17,Pichincha
+1705,Rumiñahui,17,Pichincha
+1707,San Miguel de los Bancos,17,Pichincha
+1708,Pedro Vicente Maldonado,17,Pichincha
+1709,Puerto Quito,17,Pichincha
+1801,Ambato,18,Tungurahua
+1802,Baños de Agua Santa,18,Tungurahua
+1803,Cevallos,18,Tungurahua
+1804,Mocha,18,Tungurahua
+1805,Patate,18,Tungurahua
+1806,Quero,18,Tungurahua
+1807,San Pedro de Pelileo,18,Tungurahua
+1808,Santiago de Píllaro,18,Tungurahua
+1809,Tisaleo,18,Tungurahua
+1901,Zamora,19,Zamora Chinchipe
+1902,Chinchipe,19,Zamora Chinchipe
+1903,Nangaritza,19,Zamora Chinchipe
+1904,Yacuambi,19,Zamora Chinchipe
+1905,Yantzaza,19,Zamora Chinchipe
+1906,El Pangui,19,Zamora Chinchipe
+1907,Centinela del Cóndor,19,Zamora Chinchipe
+1908,Palanda,19,Zamora Chinchipe
+1909,Paquisha,19,Zamora Chinchipe
+2001,San Cristóbal,20,Galápagos
+2002,Isabela,20,Galápagos
+2003,Santa Cruz,20,Galápagos
+2101,Lago Agrio,21,Sucumbíos
+2102,Gonzalo Pizarro,21,Sucumbíos
+2103,Putumayo,21,Sucumbíos
+2104,Shushufindi,21,Sucumbíos
+2105,Sucumbíos,21,Sucumbíos
+2106,Cascales,21,Sucumbíos
+2107,Cuyabeno,21,Sucumbíos
+2201,Francisco de Orellana,22,Orellana
+2202,Aguarico,22,Orellana
+2203,La Joya de los Sachas,22,Orellana
+2204,Loreto,22,Orellana
+2301,Santo Domingo,23,Santo Domingo de los Tsáchilas
+2302,La Concordia,23,Santo Domingo de los Tsáchilas
+2401,Santa Elena,24,Santa Elena
+2402,La Libertad,24,Santa Elena
+2403,Salinas,24,Santa Elena
