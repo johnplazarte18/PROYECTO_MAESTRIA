@@ -27,12 +27,15 @@ PROYECTO_MAESTRIA/
 │   ├── preguntas_censo.py         preguntas y reglas del formulario (no se ejecuta)
 │   ├── usar_modelo.py             predicción con los modelos de 03
 │   ├── usar_modelo_sin_transformar.py   predicción con los modelos de 04
-│   └── ejemplos/                  personas de ejemplo en JSON
+│   ├── ejemplos/                  personas de ejemplo en JSON
+│   └── extra/
+│       └── busqueda_hiperparametros_rf.py   verificación: búsqueda de hiperparámetros del RF
 ├── modelos/                       modelos entrenados (listos para usar)
 │   ├── transformador/             reglas de transformación ajustadas
 │   ├── datos_transformados/       regresión logística, Random Forest y LightGBM (.joblib)
 │   │                              + métricas e importancia de variables (.json)
-│   └── datos_sin_transformar/     los mismos modelos con los datos sin transformar
+│   ├── datos_sin_transformar/     los mismos modelos con los datos sin transformar
+│   └── busqueda_hiperparametros_rf/   resultados (JSON) de la búsqueda de verificación
 └── salidas/                       resultados generados por los scripts (no se versiona)
 ```
 
@@ -74,6 +77,16 @@ python codigo/usar_modelo_sin_transformar.py
 | 6 | `06_app_formulario.py` | Formulario web: permite elegir el modelo del paso 3 (por defecto, el mejor según `resultados_modelos.json`) | — |
 
 Todos los procesos aleatorios usan una semilla fija, por lo que los resultados se reproducen. Los datasets generados (unos 700 MB) no se suben al repositorio.
+
+## Análisis de verificación: búsqueda de hiperparámetros
+
+Los modelos de los pasos 3 y 4 usan hiperparámetros fijos (ver el protocolo). Para comprobar que esa decisión no cambia la conclusión, `codigo/extra/busqueda_hiperparametros_rf.py` hace una búsqueda aleatoria de 12 combinaciones para el Random Forest. Usa validación cruzada de 3 particiones agrupada por hogar y semilla 2022. Se ejecuta después del paso 2 y tarda entre 20 y 40 minutos:
+
+```bash
+python codigo/extra/busqueda_hiperparametros_rf.py --etapa todo
+```
+
+Sus resultados (búsqueda, umbral, métricas e importancia) quedan en `modelos/busqueda_hiperparametros_rf/*.json`.
 
 ## Protocolo de comparación
 

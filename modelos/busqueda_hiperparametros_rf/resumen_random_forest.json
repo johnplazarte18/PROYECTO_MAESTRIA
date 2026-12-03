@@ -1,0 +1,256 @@
+{
+ "datos": {
+  "archivo": "dataset_transformado.csv",
+  "objetivo": "ACCESO_ES",
+  "predictores": 67,
+  "entrenamiento": 1676219,
+  "prueba": 418389,
+  "tasa_entrenamiento_%": 38.517398834228516,
+  "tasa_prueba_%": 38.711341857910156
+ },
+ "busqueda": {
+  "muestra_personas": 299290,
+  "particiones": 3,
+  "arboles_por_ajuste": 100,
+  "configuraciones": 12,
+  "espacio": {
+   "min_samples_leaf": [
+    "5",
+    "20",
+    "50",
+    "100",
+    "200"
+   ],
+   "max_features": [
+    "sqrt",
+    "0.25",
+    "0.5"
+   ],
+   "max_depth": [
+    "None",
+    "20"
+   ],
+   "class_weight": [
+    "None",
+    "balanced_subsample"
+   ],
+   "max_samples": [
+    "0.5",
+    "None"
+   ]
+  },
+  "config_elegida": 10,
+  "parametros_elegidos": {
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": null,
+   "class_weight": null,
+   "max_samples": null
+  },
+  "auc_elegida": 0.7945407158728076,
+  "auc_de_elegida": 0.0009740468792292391,
+  "mejor_auc": 0.7947215966509869,
+  "peor_auc": 0.7814773834781238,
+  "candidatas_empate": [
+   3,
+   10
+  ],
+  "brier_elegida": 0.17771518592763025
+ },
+ "curva": {
+  "tolerancia": 0.0005,
+  "auc_maximo": 0.7937077221478361,
+  "arboles_elegidos": 100,
+  "curva": [
+   {
+    "arboles": 10,
+    "auc_validacion": 0.7905340570053161
+   },
+   {
+    "arboles": 25,
+    "auc_validacion": 0.7924802416222562
+   },
+   {
+    "arboles": 50,
+    "auc_validacion": 0.7930248041093484
+   },
+   {
+    "arboles": 100,
+    "auc_validacion": 0.793416439462157
+   },
+   {
+    "arboles": 150,
+    "auc_validacion": 0.793576686302806
+   },
+   {
+    "arboles": 200,
+    "auc_validacion": 0.7936884817164451
+   },
+   {
+    "arboles": 300,
+    "auc_validacion": 0.7937077221478361
+   }
+  ]
+ },
+ "umbral": {
+  "criterio": "máximo F1 en predicciones fuera de partición (validación cruzada)",
+  "umbral_f1": 0.35,
+  "f1_en_validacion": 0.6694084609113145,
+  "f1_con_0_5": 0.6127255766380498,
+  "umbral_youden": 0.3882603347301483
+ },
+ "entrenamiento": {
+  "arboles": 100,
+  "registros": 1676219,
+  "nodos_promedio": 32580.92,
+  "profundidad_promedio": 66.32,
+  "tamano_archivo_mb": 75.2
+ },
+ "evaluacion": {
+  "auc": 0.8006317543072309,
+  "auc_ic95": [
+   0.7985266643763077,
+   0.8031039316569534
+  ],
+  "f1": 0.6771755190916867,
+  "sensibilidad": 0.8064569904423206,
+  "umbral": 0.35
+ },
+ "importancia": {
+  "auc_base_muestra": 0.8011613346282971,
+  "muestra": 100000,
+  "repeticiones": 3,
+  "variables": [
+   {
+    "nombre": "P31",
+    "caida_auc_media": 0.04862502571168903,
+    "caida_auc_de": 0.0009240773785276489,
+    "descripcion": "Estado conyugal",
+    "importancia_impureza": 0.16279654246755745
+   },
+   {
+    "nombre": "NBI_HOGAR",
+    "caida_auc_media": 0.032074857664341705,
+    "caida_auc_de": 0.001022481337660655,
+    "descripcion": "Pobreza NBI del hogar",
+    "importancia_impureza": 0.16044153024939764
+   },
+   {
+    "nombre": "P01",
+    "caida_auc_media": 0.0308072971904626,
+    "caida_auc_de": 0.0003403157769396497,
+    "descripcion": "Parentesco con el representante",
+    "importancia_impureza": 0.09827600796270156
+   },
+   {
+    "nombre": "P03",
+    "caida_auc_media": 0.026035156353434414,
+    "caida_auc_de": 0.00029814745149344595,
+    "descripcion": "Edad",
+    "importancia_impureza": 0.07676797629893328
+   },
+   {
+    "nombre": "CANTON",
+    "caida_auc_media": 0.023517861875312757,
+    "caida_auc_de": 0.0001368031615443457,
+    "descripcion": "Cantón (tasa de acceso)",
+    "importancia_impureza": 0.12866818220290224
+   },
+   {
+    "nombre": "ANALF_DIG",
+    "caida_auc_media": 0.022929406539227964,
+    "caida_auc_de": 0.0009711140131655256,
+    "descripcion": "Analfabetismo digital",
+    "importancia_impureza": 0.07758642705412208
+   },
+   {
+    "nombre": "P02",
+    "caida_auc_media": 0.020711563101803,
+    "caida_auc_de": 0.0001547336474558119,
+    "descripcion": "Sexo",
+    "importancia_impureza": 0.041797618444128014
+   },
+   {
+    "nombre": "P10R",
+    "caida_auc_media": 0.015139114655261151,
+    "caida_auc_de": 0.0004637605324889457,
+    "descripcion": "Idiomas",
+    "importancia_impureza": 0.08070302159835067
+   },
+   {
+    "nombre": "I01",
+    "caida_auc_media": 0.009940169009662325,
+    "caida_auc_de": 0.00029042474683593517,
+    "descripcion": "Provincia",
+    "importancia_impureza": 0.05494825351421627
+   },
+   {
+    "nombre": "AUR",
+    "caida_auc_media": 0.009939966255278857,
+    "caida_auc_de": 6.759101493547623e-05,
+    "descripcion": "Área urbana/rural",
+    "importancia_impureza": 0.03623581810992978
+   },
+   {
+    "nombre": "DFUNC",
+    "caida_auc_media": 0.007981266512466889,
+    "caida_auc_de": 0.0002980442320291196,
+    "descripcion": "Dificultad funcional",
+    "importancia_impureza": 0.023007870700052654
+   },
+   {
+    "nombre": "P11",
+    "caida_auc_media": 0.006498583144691539,
+    "caida_auc_de": 0.00031389314410153744,
+    "descripcion": "Autoidentificación étnica",
+    "importancia_impureza": 0.027434219551281083
+   },
+   {
+    "nombre": "MIGRA_5A",
+    "caida_auc_media": 0.006157473719323699,
+    "caida_auc_de": 0.0003367838915703372,
+    "descripcion": "Migración en 5 años",
+    "importancia_impureza": 0.02256543573385951
+   },
+   {
+    "nombre": "POB_IG_OS",
+    "caida_auc_media": 0.001215815639636168,
+    "caida_auc_de": 0.00016908101573425148,
+    "descripcion": "Identidad de género y orientación sexual",
+    "importancia_impureza": 0.008771096112567857
+   }
+  ],
+  "bloques": [
+   {
+    "nombre": "Características individuales",
+    "caida_auc_media": 0.08993541878784879,
+    "caida_auc_de": 0.0012420023184297774,
+    "variables": "P02, P03, P31, POB_IG_OS, DFUNC"
+   },
+   {
+    "nombre": "Hogar",
+    "caida_auc_media": 0.07072239960174327,
+    "caida_auc_de": 0.0012706176207409325,
+    "variables": "NBI_HOGAR, P01"
+   },
+   {
+    "nombre": "Territorio",
+    "caida_auc_media": 0.046187204050231356,
+    "caida_auc_de": 0.0004045044853901304,
+    "variables": "I01, CANTON, AUR, MIGRA_5A"
+   },
+   {
+    "nombre": "Identidad cultural e idioma",
+    "caida_auc_media": 0.024230756781150647,
+    "caida_auc_de": 0.00035435371309956384,
+    "variables": "P11, P10R"
+   },
+   {
+    "nombre": "Conectividad digital",
+    "caida_auc_media": 0.022929406539227964,
+    "caida_auc_de": 0.0009711140131655256,
+    "variables": "ANALF_DIG"
+   }
+  ]
+ }
+}

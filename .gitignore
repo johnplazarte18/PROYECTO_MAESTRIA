@@ -18,6 +18,9 @@ salidas/
 *.png
 *.jpg
 modelos/**/cache/
+# Búsqueda exploratoria del Random Forest: solo se versionan sus JSON (el modelo pesa ~75 MB)
+modelos/busqueda_hiperparametros_rf/*.joblib
+modelos/busqueda_hiperparametros_rf/graficos/
 
 # Python
 __pycache__/
