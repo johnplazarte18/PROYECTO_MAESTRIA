@@ -1,0 +1,142 @@
+{
+ "importancia": {
+  "NBI_HOGAR": 0.4595928715640279,
+  "P31": 0.4162285970642005,
+  "P03": 0.2858418711719271,
+  "P01": 0.2837664165459025,
+  "P02": 0.2707299148003115,
+  "CANTON": 0.2670469881143877,
+  "ANALF_DIG": 0.2082929879933526,
+  "AUR": 0.1665788723449871,
+  "P10R": 0.13987939860767393,
+  "I01": 0.13276036897887825,
+  "P11": 0.09771720864124431,
+  "DFUNC": 0.05622291784258434,
+  "MIGRA_5A": 0.03645249668292398,
+  "POB_IG_OS": 0.00353920546227271
+ },
+ "pobreza_territorio": [
+  {
+   "dimension": "Área",
+   "grupo": "Rural",
+   "n_pobres": 11299,
+   "shap_nbi_pobres": -0.550282946777996,
+   "shap_territorio_pobres": -0.26744946926799,
+   "shap_territorio_no_pobres": -0.1547282255756598
+  },
+  {
+   "dimension": "Área",
+   "grupo": "Urbana",
+   "n_pobres": 8549,
+   "shap_nbi_pobres": -0.5669756762915668,
+   "shap_territorio_pobres": 0.0828623963484573,
+   "shap_territorio_no_pobres": 0.13657356158855433
+  },
+  {
+   "dimension": "Región",
+   "grupo": "Costa",
+   "n_pobres": 12739,
+   "shap_nbi_pobres": -0.5513201001652445,
+   "shap_territorio_pobres": -0.12358779561871786,
+   "shap_territorio_no_pobres": -0.05964251963794297
+  },
+  {
+   "dimension": "Región",
+   "grupo": "Sierra",
+   "n_pobres": 5380,
+   "shap_nbi_pobres": -0.5795084140005002,
+   "shap_territorio_pobres": -0.01571424798092379,
+   "shap_territorio_no_pobres": 0.20776134454139675
+  },
+  {
+   "dimension": "Región",
+   "grupo": "Amazonía",
+   "n_pobres": 1709,
+   "shap_nbi_pobres": -0.5346618411861288,
+   "shap_territorio_pobres": -0.38395854680368663,
+   "shap_territorio_no_pobres": -0.2502180667163449
+  },
+  {
+   "dimension": "Región",
+   "grupo": "Galápagos",
+   "n_pobres": 20,
+   "shap_nbi_pobres": -0.49814811731733777,
+   "shap_territorio_pobres": 0.07959060678294806,
+   "shap_territorio_no_pobres": 0.08425120624852137
+  },
+  {
+   "dimension": "Quintil de acceso del cantón",
+   "grupo": "Q5 (mayor acceso)",
+   "n_pobres": 1560,
+   "shap_nbi_pobres": -0.5943653686695268,
+   "shap_territorio_pobres": 0.31343151682257125,
+   "shap_territorio_no_pobres": 0.2985066578547088
+  },
+  {
+   "dimension": "Quintil de acceso del cantón",
+   "grupo": "Q4",
+   "n_pobres": 3430,
+   "shap_nbi_pobres": -0.5840669483109645,
+   "shap_territorio_pobres": 0.25766800376068094,
+   "shap_territorio_no_pobres": 0.3477567843919278
+  },
+  {
+   "dimension": "Quintil de acceso del cantón",
+   "grupo": "Q2",
+   "n_pobres": 6552,
+   "shap_nbi_pobres": -0.560781657786665,
+   "shap_territorio_pobres": -0.12920316673590482,
+   "shap_territorio_no_pobres": -0.1279566333878404
+  },
+  {
+   "dimension": "Quintil de acceso del cantón",
+   "grupo": "Q1 (menor acceso)",
+   "n_pobres": 6470,
+   "shap_nbi_pobres": -0.5348331239960772,
+   "shap_territorio_pobres": -0.4967947324047284,
+   "shap_territorio_no_pobres": -0.46727791085732034
+  },
+  {
+   "dimension": "Quintil de acceso del cantón",
+   "grupo": "Q3",
+   "n_pobres": 1836,
+   "shap_nbi_pobres": -0.5444176091270492,
+   "shap_territorio_pobres": 0.20399004416875605,
+   "shap_territorio_no_pobres": 0.08324160094313252
+  }
+ ],
+ "interacciones_nbi": [
+  {
+   "par": "NBI_HOGAR x P31",
+   "interaccion_media_abs": 0.060311960158363535
+  },
+  {
+   "par": "NBI_HOGAR x ANALF_DIG",
+   "interaccion_media_abs": 0.04447748473063871
+  },
+  {
+   "par": "NBI_HOGAR x CANTON",
+   "interaccion_media_abs": 0.04394521046253829
+  },
+  {
+   "par": "NBI_HOGAR x P03",
+   "interaccion_media_abs": 0.0433214256199656
+  },
+  {
+   "par": "NBI_HOGAR x I01",
+   "interaccion_media_abs": 0.019502002441009567
+  },
+  {
+   "par": "NBI_HOGAR x AUR",
+   "interaccion_media_abs": 0.015219465472733246
+  },
+  {
+   "par": "NBI_HOGAR x P01",
+   "interaccion_media_abs": 0.013608396538768629
+  },
+  {
+   "par": "NBI_HOGAR x P11",
+   "interaccion_media_abs": 0.0068130600034996686
+  }
+ ]
+}

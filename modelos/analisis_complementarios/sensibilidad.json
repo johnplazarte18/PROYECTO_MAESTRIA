@@ -1,0 +1,255 @@
+{
+ "metricas": [
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Completo",
+   "variables": 72,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7865712805939826,
+   "IC_inf": 0.7851919008586765,
+   "IC_sup": 0.7879506603292887,
+   "F1": 0.6619807400783048,
+   "Sensibilidad": 0.7495369341335112,
+   "Especificidad": 0.674719703617042,
+   "Precisión": 0.5927405179485177,
+   "Brier": 0.18949895669588857
+  },
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin estado conyugal y parentesco",
+   "variables": 57,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7432280181870206,
+   "IC_inf": 0.74172539082895,
+   "IC_sup": 0.7447306455450912,
+   "F1": 0.6253273705915433,
+   "Sensibilidad": 0.7208885925267343,
+   "Especificidad": 0.6306600370478698,
+   "Precisión": 0.5521360407819697,
+   "Brier": 0.20559672461425066
+  },
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin NBI",
+   "variables": 70,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7752472353912851,
+   "IC_inf": 0.7738362814864161,
+   "IC_sup": 0.7766581892961542,
+   "F1": 0.6513346799886122,
+   "Sensibilidad": 0.7415907238645625,
+   "Especificidad": 0.6617334503266062,
+   "Precisión": 0.5806643429328358,
+   "Brier": 0.19398746069637657
+  },
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin las tres variables",
+   "variables": 55,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7242349453863208,
+   "IC_inf": 0.7226931166349139,
+   "IC_sup": 0.7257767741377278,
+   "F1": 0.6036749421607699,
+   "Sensibilidad": 0.6822688992615643,
+   "Especificidad": 0.6348483962172176,
+   "Precisión": 0.5413178404698805,
+   "Brier": 0.21114861143101335
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Completo",
+   "variables": 67,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.8005246730486812,
+   "IC_inf": 0.7991959374874589,
+   "IC_sup": 0.8018534086099036,
+   "F1": 0.6726750861079219,
+   "Sensibilidad": 0.7596688152922871,
+   "Especificidad": 0.6848318221702252,
+   "Precisión": 0.603558394160584,
+   "Brier": 0.18325568669044218
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin estado conyugal y parentesco",
+   "variables": 52,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7542181253339879,
+   "IC_inf": 0.7527492064803759,
+   "IC_sup": 0.7556870441875999,
+   "F1": 0.6311482772982288,
+   "Sensibilidad": 0.7157701711491442,
+   "Especificidad": 0.6511026615969582,
+   "Precisión": 0.5644197765281531,
+   "Brier": 0.20120020727801644
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin NBI",
+   "variables": 65,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7905089811127441,
+   "IC_inf": 0.7891495313942033,
+   "IC_sup": 0.791868430831285,
+   "F1": 0.6641137205091479,
+   "Sensibilidad": 0.7586315477513521,
+   "Especificidad": 0.6677586038802769,
+   "Precisión": 0.5905385791047072,
+   "Brier": 0.18745386633091754
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin las tres variables",
+   "variables": 50,
+   "n": 418389,
+   "tasa_acceso": 0.3871134279342908,
+   "AUC": 0.7367130680606002,
+   "IC_inf": 0.7352045606245535,
+   "IC_sup": 0.7382215754966469,
+   "F1": 0.6134379190644093,
+   "Sensibilidad": 0.6933824800572966,
+   "Especificidad": 0.6417042020083845,
+   "Precisión": 0.550022284368128,
+   "Brier": 0.2068420791164262
+  },
+  {
+   "modelo": "LightGBM (bachilleres)",
+   "escenario": "Completo",
+   "variables": 67,
+   "n": 349587,
+   "tasa_acceso": 0.46330098087171434,
+   "AUC": 0.7764881371389145,
+   "IC_inf": 0.7749771049666686,
+   "IC_sup": 0.7779991693111604,
+   "F1": 0.6944965829590447,
+   "Sensibilidad": 0.7413190585562224,
+   "Especificidad": 0.6602975114991232,
+   "Precisión": 0.6532374335565796,
+   "Brier": 0.19228630916023254
+  },
+  {
+   "modelo": "LightGBM (bachilleres)",
+   "escenario": "Sin las tres variables",
+   "variables": 50,
+   "n": 349587,
+   "tasa_acceso": 0.46330098087171434,
+   "AUC": 0.7131754176341727,
+   "IC_inf": 0.7114958486974018,
+   "IC_sup": 0.7148549865709436,
+   "F1": 0.6383913296505014,
+   "Sensibilidad": 0.6739028426069991,
+   "Especificidad": 0.6224609989180431,
+   "Precisión": 0.6064350521993744,
+   "Brier": 0.21391282790542207
+  }
+ ],
+ "delong": [
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin estado conyugal y parentesco",
+   "diferencia_vs_completo": -0.04334326240696207,
+   "p": 0.0
+  },
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin NBI",
+   "diferencia_vs_completo": -0.011324045202697475,
+   "p": 0.0
+  },
+  {
+   "modelo": "Regresión logística",
+   "escenario": "Sin las tres variables",
+   "diferencia_vs_completo": -0.0623363352076618,
+   "p": 0.0
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin estado conyugal y parentesco",
+   "diferencia_vs_completo": -0.046306547714693336,
+   "p": 0.0
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin NBI",
+   "diferencia_vs_completo": -0.010015691935937099,
+   "p": 0.0
+  },
+  {
+   "modelo": "LightGBM",
+   "escenario": "Sin las tres variables",
+   "diferencia_vs_completo": -0.06381160498808103,
+   "p": 0.0
+  },
+  {
+   "modelo": "LightGBM (bachilleres)",
+   "escenario": "Sin las tres variables",
+   "diferencia_vs_completo": -0.06331271950474182,
+   "p": 0.0
+  }
+ ],
+ "importancia_lightgbm_sin_tres": [
+  {
+   "variable": "CANTON",
+   "caida_auc": 0.059889543085947815,
+   "de": 0.0002124172932365116
+  },
+  {
+   "variable": "AUR",
+   "caida_auc": 0.036748749425442706,
+   "de": 0.0006434349170885045
+  },
+  {
+   "variable": "ANALF_DIG",
+   "caida_auc": 0.03543235270082087,
+   "de": 0.0001049157551870784
+  },
+  {
+   "variable": "P10R",
+   "caida_auc": 0.02525439245552019,
+   "de": 0.000380635725561122
+  },
+  {
+   "variable": "P03",
+   "caida_auc": 0.02138511411059126,
+   "de": 0.0005459312196221793
+  },
+  {
+   "variable": "P11",
+   "caida_auc": 0.01722394030832371,
+   "de": 0.00044186270127088105
+  },
+  {
+   "variable": "I01",
+   "caida_auc": 0.012776772421778585,
+   "de": 0.000227770724515008
+  },
+  {
+   "variable": "MIGRA_5A",
+   "caida_auc": 0.010736821355468532,
+   "de": 0.00021134863000327344
+  },
+  {
+   "variable": "P02",
+   "caida_auc": 0.010262038872768109,
+   "de": 8.669274340531684e-05
+  },
+  {
+   "variable": "DFUNC",
+   "caida_auc": 0.00822368384813732,
+   "de": 0.0002442514654848216
+  },
+  {
+   "variable": "POB_IG_OS",
+   "caida_auc": 0.00021138224276199638,
+   "de": 5.301755347953764e-05
+  }
+ ]
+}

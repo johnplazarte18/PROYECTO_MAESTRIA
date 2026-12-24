@@ -2,11 +2,15 @@
 """
 06_app_formulario.py
 ====================
-Formulario web para estimar la probabilidad de acceso a la educación superior
-de una persona de 18 a 24 años con los modelos del entrenamiento conjunto
+Prototipo demostrativo (no es un sistema en producción) que muestra cómo los modelos
+estiman la probabilidad de acceso a la educación superior para un perfil de 18 a 24 años,
+con los modelos del entrenamiento conjunto
 (modelos/datos_transformados/, generados por 03_modelos_datos_transformados.py).
 En la barra lateral se puede elegir el modelo; por defecto se usa el mejor
 según resultados_modelos.json (criterio: AUC en el conjunto de prueba).
+Con LightGBM se muestra la probabilidad calibrada (modelos/calibracion/, generada por
+07_analisis_complementarios.py), que puede leerse como la proporción esperada de acceso
+entre personas con el mismo perfil.
 
 Ejecución (desde la raíz del repositorio):
     python -m pip install -r requirements.txt
@@ -30,6 +34,7 @@ import preguntas_censo as pc      # noqa: E402
 import usar_modelo as um          # noqa: E402  (misma transformación que en el entrenamiento)
 
 CARPETA_MODELOS = os.path.join(RAIZ, "modelos", "datos_transformados")
+CALIBRADOR = os.path.join(RAIZ, "modelos", "calibracion", "calibrador_lightgbm.joblib")
 ARCHIVOS = {"LightGBM": "lightgbm.joblib", "Random Forest": "random_forest.joblib",
             "Regresión logística": "regresion_logistica.joblib"}
 
@@ -50,6 +55,13 @@ def cargar_modelo(nombre):
     """Carga una sola vez cada modelo (queda en memoria al cambiar de opción)."""
     import joblib
     return joblib.load(os.path.join(CARPETA_MODELOS, ARCHIVOS[nombre]))
+
+
+@st.cache_resource
+def cargar_calibrador():
+    """Calibrador isotónico de LightGBM; None si no existe o para otros modelos."""
+    import joblib
+    return joblib.load(CALIBRADOR)["calibrador"] if os.path.exists(CALIBRADOR) else None
 
 
 @st.cache_resource
@@ -98,8 +110,11 @@ def main():
     met = paquete["metricas"]
 
     st.title("Estimación del acceso a la educación superior")
-    st.caption(f"Modelo {paquete['nombre']} entrenado con los microdatos del Censo de Población y Vivienda 2022 "
-               "(personas de 18 a 24 años). Responda las preguntas tal como las formula el censo.")
+    st.caption(f"Prototipo demostrativo del trabajo de titulación. Modelo {paquete['nombre']} entrenado con los "
+               "microdatos del Censo de Población y Vivienda 2022 (personas de 18 a 24 años). "
+               "Responda las preguntas tal como las formula el censo.")
+    st.warning("Uso exclusivamente ilustrativo: muestra la probabilidad de acceso de un perfil censal. "
+               "No debe usarse para decidir sobre personas concretas (admisión, cupos o becas).")
 
     with st.sidebar:
         st.subheader("Sobre el modelo")
@@ -183,8 +198,18 @@ def main():
 
     st.header("Resultado")
     st.caption(f"Estimación con el modelo **{eleccion}**.")
+    calibrador = cargar_calibrador() if eleccion == "LightGBM" else None
     c1, c2 = st.columns(2)
-    c1.metric("Probabilidad estimada de acceso", f"{prob:.1%}")
+    if calibrador is not None:
+        prob_cal = float(calibrador.predict([prob])[0])
+        c1.metric("Probabilidad calibrada de acceso", f"{prob_cal:.1%}",
+                  help="Proporción esperada de acceso entre personas con el mismo perfil en el censo "
+                       "(tasa nacional: 38,7 %).")
+        prob = prob_cal
+    else:
+        c1.metric("Puntaje de propensión (sin calibrar)", f"{prob:.1%}",
+                  help="Este modelo se entrenó con ponderación balanceada de clases: el valor sirve para "
+                       "comparar perfiles, no como tasa esperada. Use LightGBM para la probabilidad calibrada.")
     c2.metric("Clasificación (umbral {:.2f})".format(paquete["umbral"]),
               "Accede" if accede else "No accede")
     st.progress(min(max(prob, 0.0), 1.0))

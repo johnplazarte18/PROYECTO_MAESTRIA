@@ -1,0 +1,124 @@
+{
+ "metricas": [
+  {
+   "probabilidad": "Sin calibrar",
+   "media_predicha": 0.47012033532914116,
+   "tasa_observada": 0.3871134279342908,
+   "Brier": 0.18325568669044218,
+   "Log-loss": 0.5399817891134945,
+   "ECE": 0.08300690739485043,
+   "AUC": 0.8005246730486814
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "media_predicha": 0.38679471599241355,
+   "tasa_observada": 0.3871134279342908,
+   "Brier": 0.17528104941658534,
+   "Log-loss": 0.5208104396777654,
+   "ECE": 0.0024147938249307246,
+   "AUC": 0.8005039013805644
+  }
+ ],
+ "curva": [
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.05950554555156338,
+   "observada": 0.03288718929254302
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.1396264439307604,
+   "observada": 0.0976863138773364
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.23950053406933372,
+   "observada": 0.16360333659982312
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.3483440622271396,
+   "observada": 0.24881091804297426
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.4439118110706684,
+   "observada": 0.33857514996534666
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.5315112500804993,
+   "observada": 0.42029401219074936
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.607767301041615,
+   "observada": 0.4902127458619631
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.6846029964177147,
+   "observada": 0.5693513657368204
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.7672864957582257,
+   "observada": 0.6743986254295533
+  },
+  {
+   "probabilidad": "Sin calibrar",
+   "predicha": 0.8803109328698774,
+   "observada": 0.8365934828931932
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.033713687390734576,
+   "observada": 0.03476441204266235
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.09388200494181191,
+   "observada": 0.10008046670690002
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.16634505514181816,
+   "observada": 0.1653114615003889
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.2563904776455083,
+   "observada": 0.2560680146249064
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.34284854973206713,
+   "observada": 0.34393299047813025
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.42000485639137913,
+   "observada": 0.4228687926304397
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.49124095730393735,
+   "observada": 0.4925459739332262
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.5801289599066769,
+   "observada": 0.574439603767615
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.68273875741398,
+   "observada": 0.6805330021969624
+  },
+  {
+   "probabilidad": "Calibrada (isotónica)",
+   "predicha": 0.8418188048281695,
+   "observada": 0.8420693489688638
+  }
+ ]
+}

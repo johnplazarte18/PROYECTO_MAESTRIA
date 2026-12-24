@@ -23,6 +23,7 @@ PROYECTO_MAESTRIA/
 │   ├── 04_modelos_datos_sin_transformar.py
 │   ├── 05_comparacion_transformado_vs_sin_transformar.py
 │   ├── 06_app_formulario.py
+│   ├── 07_analisis_complementarios.py
 │   ├── utilidades_modelos.py      funciones comunes de 03 y 04 (no se ejecuta)
 │   ├── preguntas_censo.py         preguntas y reglas del formulario (no se ejecuta)
 │   ├── usar_modelo.py             predicción con los modelos de 03
@@ -35,7 +36,9 @@ PROYECTO_MAESTRIA/
 │   ├── datos_transformados/       regresión logística, Random Forest y LightGBM (.joblib)
 │   │                              + métricas e importancia de variables (.json)
 │   ├── datos_sin_transformar/     los mismos modelos con los datos sin transformar
-│   └── busqueda_hiperparametros_rf/   resultados (JSON) de la búsqueda de verificación
+│   ├── busqueda_hiperparametros_rf/   resultados (JSON) de la búsqueda de verificación
+│   ├── analisis_complementarios/  resultados (JSON) de los análisis de robustez
+│   └── calibracion/               calibrador isotónico de LightGBM (lo usa el formulario)
 └── salidas/                       resultados generados por los scripts (no se versiona)
 ```
 
@@ -74,7 +77,8 @@ python codigo/usar_modelo_sin_transformar.py
 | 3 | `03_modelos_datos_transformados.py` | Entrenamiento conjunto de la regresión logística, el Random Forest y LightGBM con los datos transformados: métricas, tiempos, importancia por permutación y elección del mejor modelo | `modelos/datos_transformados/` |
 | 4 | `04_modelos_datos_sin_transformar.py` | Los mismos modelos con los códigos del censo sin transformar, con la misma partición | `modelos/datos_sin_transformar/` |
 | 5 | `05_comparacion_transformado_vs_sin_transformar.py` | Compara ambos experimentos: métricas, prueba de DeLong y tiempos de entrenamiento | `salidas/comparacion/` |
-| 6 | `06_app_formulario.py` | Formulario web: permite elegir el modelo del paso 3 (por defecto, el mejor según `resultados_modelos.json`) | — |
+| 6 | `06_app_formulario.py` | Prototipo demostrativo: permite elegir el modelo del paso 3 (por defecto, el mejor según `resultados_modelos.json`); con LightGBM muestra la probabilidad calibrada | — |
+| 7 | `07_analisis_complementarios.py` | Robustez: modelo solo con bachilleres (ACCESO_ES_BACH), sensibilidad sin estado conyugal, parentesco y NBI, selección con validación, random forest con todos los registros, calibración, desempeño por etnia y SHAP | `salidas/analisis_complementarios/`, `modelos/analisis_complementarios/`, `modelos/calibracion/` |
 
 Todos los procesos aleatorios usan una semilla fija, por lo que los resultados se reproducen. Los datasets generados (unos 700 MB) no se suben al repositorio.
 
